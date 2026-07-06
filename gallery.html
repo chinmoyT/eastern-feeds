@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gallery — Eastern Feeds | Feed Manufacturing Facility &amp; Farm Photos, Guwahati, Assam</title>
+  <meta name="description" content="Photo gallery of Eastern Feeds — our manufacturing facility in Panikhaiti Guwahati, feed storage, transport, farm visits and events across Assam.">
+  <meta name="keywords" content="Eastern Feeds gallery, feed factory Guwahati photos, poultry feed manufacturing Assam, feed facility Panikhaiti, animal feed company Assam photos, pig feed factory Guwahati">
+  <meta name="author" content="Eastern Feeds">
+  <meta name="geo.region" content="IN-AS">
+  <meta name="geo.placename" content="Guwahati, Assam">
+  <meta property="og:title" content="Eastern Feeds Gallery — Feed Facility &amp; Farm Photos, Guwahati, Assam">
+  <meta property="og:description" content="Photos from Eastern Feeds' manufacturing facility in Panikhaiti, Guwahati and the farming communities we serve across Assam.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Eastern Feeds">
+  <link rel="icon" type="image/jpeg" href="logo.jpeg">
+  <link rel="apple-touch-icon" href="logo.jpeg">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* Gallery-specific extra styles */
+    .gallery-categories {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+    .gallery-info-banner {
+      background: var(--green-pale);
+      border: 1px solid var(--green-light);
+      border-radius: var(--radius-md);
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 40px;
+      color: var(--green-dark);
+    }
+    .gallery-info-banner .gi-icon { font-size: 1.6rem; flex-shrink: 0; }
+    .gallery-info-banner p { font-size: .9rem; margin: 0; }
+    .gallery-info-banner strong { display: block; margin-bottom: 3px; }
+
+    /* Real photo items */
+    .gallery-item > img {
+      position: absolute;
+      inset: 0;
+      width: 100%; height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+  </style>
+</head>
+<body id="top">
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Eastern Feeds Home">
+        <div class="logo-icon"><img src="logo.jpeg" alt="Eastern Feeds logo"></div>
+        <div class="logo-text">
+          <div class="logo-name">Eastern Feeds</div>
+          <div class="logo-tagline">Guarantee for FCR</div>
+        </div>
+      </a>
+      <button class="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" role="list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- PAGE HERO -->
+    <header class="page-hero" role="banner">
+      <div class="container">
+        <h1>Our Gallery</h1>
+        <p>A window into Eastern Feeds — our facility, our products and the farming families we serve.</p>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">›</span>
+          <span aria-current="page">Gallery</span>
+        </nav>
+      </div>
+    </header>
+
+    <!-- GALLERY SECTION -->
+    <section class="section" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header fade-up">
+          <div class="label">Photo Gallery</div>
+          <h2 id="gallery-heading">Life at Eastern Feeds</h2>
+          <p>From our manufacturing floor to farmers' fields — these images tell the story of Eastern Feeds.</p>
+        </div>
+
+        <!-- Category filter -->
+        <div class="gallery-categories fade-up" role="group" aria-label="Filter gallery by category">
+          <button class="filter-btn active" data-gcat="all">All Photos</button>
+          <button class="filter-btn" data-gcat="facility">🏭 Facility</button>
+          <button class="filter-btn" data-gcat="product">📦 Products</button>
+          <button class="filter-btn" data-gcat="farm">🌾 Farm Visits</button>
+          <button class="filter-btn" data-gcat="team">👥 Our Team</button>
+          <button class="filter-btn" data-gcat="event">🎉 Events</button>
+        </div>
+
+        <!-- Gallery Grid — 15 placeholder slots -->
+        <div class="gallery-grid fade-up" id="galleryGrid" role="list">
+
+          <div class="gallery-item" role="listitem" data-gcat="facility" data-title="Manufacturing Unit — Eastern Feeds, Panikhaiti"
+               data-src="gallery/manufacturing-unit1.png" tabindex="0" aria-label="Eastern Feeds manufacturing unit exterior">
+            <img src="gallery/manufacturing-unit1.png" alt="Eastern Feeds manufacturing unit — Panikhaiti, Guwahati" loading="lazy">
+            <div class="gallery-overlay" aria-hidden="true">🔍</div>
+          </div>
+
+          <div class="gallery-item" role="listitem" data-gcat="product" data-title="Chicken Feed Manufacturing — Eastern Feeds"
+               data-src="gallery/chicken-feed-manufacturing1.jfif" tabindex="0" aria-label="Chicken feed manufacturing process photo">
+            <img src="gallery/chicken-feed-manufacturing1.jfif" alt="Chicken feed manufacturing process — Eastern Feeds" loading="lazy">
+            <div class="gallery-overlay" aria-hidden="true">🔍</div>
+          </div>
+
+          <div class="gallery-item" role="listitem" data-gcat="farm" data-title="Farm Visit — Poultry Farm, Assam"
+               data-src="gallery/farm-visit-1.jpg" tabindex="0" aria-label="Farm visit photo 1">
+            <img src="gallery/farm-visit-1.jpg" alt="Eastern Feeds farm visit — poultry farm Assam" loading="lazy">
+            <div class="gallery-overlay" aria-hidden="true">🔍</div>
+          </div>
+
+          <div class="gallery-item" role="listitem" data-gcat="facility" data-title="Operations Control Room — Eastern Feeds"
+               data-src="gallery/factory1.jpeg" tabindex="0" aria-label="Eastern Feeds operations control room with CCTV monitoring">
+            <img src="gallery/factory1.jpeg" alt="Eastern Feeds operations control room — production monitoring and management" loading="lazy">
+            <div class="gallery-overlay" aria-hidden="true">🔍</div>
+          </div>
+
+          <div class="gallery-item" role="listitem" data-gcat="farm" data-title="Farm Visit — Field Partner, Assam"
+               data-src="gallery/farm-visit-2.jpg" tabindex="0" aria-label="Farm visit photo 2">
+            <img src="gallery/farm-visit-2.jpg" alt="Eastern Feeds farm visit — field partner Assam" loading="lazy">
+            <div class="gallery-overlay" aria-hidden="true">🔍</div>
+          </div>
+
+          <div class="gallery-item" role="listitem" data-gcat="event" data-title="Farmer Felicitation Event — Eastern Feeds"
+               data-src="gallery/events1.PNG" tabindex="0" aria-label="Farmer felicitation event photo">
+            <img src="gallery/events1.PNG" alt="Eastern Feeds farmer felicitation event — award ceremony Assam" loading="lazy">
+            <div class="gallery-overlay" aria-hidden="true">🔍</div>
+          </div>
+
+          <div class="gallery-item" role="listitem" data-gcat="event" data-title="Annual Poultry Producers' Meet — Eastern Feeds"
+               data-src="gallery/events2.png" tabindex="0" aria-label="Eastern Feeds felicitation at annual poultry producers meet Assam">
+            <img src="gallery/events2.png" alt="Eastern Feeds felicitation at annual poultry producers meet — Assam" loading="lazy">
+            <div class="gallery-overlay" aria-hidden="true">🔍</div>
+          </div>
+
+          <div class="gallery-item" role="listitem" data-gcat="facility" data-title="Feed Storage Warehouse — Eastern Feeds"
+               data-src="gallery/feed-storage1.png" tabindex="0" aria-label="Feed storage warehouse with stacked bags">
+            <img src="gallery/feed-storage1.png" alt="Eastern Feeds feed storage warehouse — stacked bags and loading" loading="lazy">
+            <div class="gallery-overlay" aria-hidden="true">🔍</div>
+          </div>
+
+          <div class="gallery-item" role="listitem" data-gcat="farm" data-title="Farm Visit — Livestock Farm, Assam"
+               data-src="gallery/farm-visit-3.jpg" tabindex="0" aria-label="Farm visit photo 3">
+            <img src="gallery/farm-visit-3.jpg" alt="Eastern Feeds farm visit — livestock farm Assam" loading="lazy">
+            <div class="gallery-overlay" aria-hidden="true">🔍</div>
+          </div>
+
+          <div class="gallery-item" role="listitem" data-gcat="facility" data-title="Dispatch & Logistics — Eastern Feeds Transport"
+               data-src="gallery/transport-1.png" tabindex="0" aria-label="Eastern Feeds dispatch area with trucks loading">
+            <img src="gallery/transport-1.png" alt="Eastern Feeds dispatch and logistics — trucks loading at facility" loading="lazy">
+            <div class="gallery-overlay" aria-hidden="true">🔍</div>
+          </div>
+
+          <div class="gallery-item" role="listitem" data-gcat="facility" data-title="Eastern Feeds Plant — Warehouse Exterior"
+               data-src="gallery/factory2.png" tabindex="0" aria-label="Eastern Feeds manufacturing plant warehouse exterior">
+            <img src="gallery/factory2.png" alt="Eastern Feeds manufacturing plant exterior — warehouse and storage facility" loading="lazy">
+            <div class="gallery-overlay" aria-hidden="true">🔍</div>
+          </div>
+
+          <div class="gallery-item" role="listitem" data-gcat="product" data-title="Eastern Feeds Product Stock — Ready for Dispatch"
+               data-src="gallery/factory3.jpeg" tabindex="0" aria-label="Eastern Feeds branded feed bags stacked in warehouse">
+            <img src="gallery/factory3.jpeg" alt="Eastern Feeds branded feed bags — Sonali Finisher, Rodali poultry feed and fish feed stacked in warehouse" loading="lazy">
+            <div class="gallery-overlay" aria-hidden="true">🔍</div>
+          </div>
+
+        </div>
+        <!-- end gallery grid -->
+
+      </div>
+    </section>
+
+    <!-- UPLOAD CTA -->
+    <section class="section section-alt" aria-label="Upload gallery images">
+      <div class="container" style="text-align:center">
+        <div class="fade-up">
+          <div style="font-size:3rem;margin-bottom:16px" aria-hidden="true">📸</div>
+          <h2 style="font-family:var(--font-heading);font-size:1.8rem;color:var(--green-dark);margin-bottom:12px">
+            Share Your Eastern Feeds Story
+          </h2>
+          <p style="max-width:520px;margin:0 auto 28px;color:var(--gray-dark)">
+            Are you a farmer or partner using Eastern Feeds? We'd love to feature your success story and
+            farm photos in our gallery. Reach out and let's celebrate your achievements together.
+          </p>
+          <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview">
+    <div class="lightbox-inner">
+      <button class="lightbox-close" aria-label="Close preview">&times;</button>
+      <div class="lightbox-content"></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-wrap">
+          <div class="footer-logo-img"><img src="logo.jpeg" alt="Eastern Feeds logo"></div>
+          <div class="footer-logo-name">Eastern Feeds</div>
+        </div>
+          <div class="footer-logo-tag">Guarantee for FCR</div>
+          <p>A trusted feed manufacturing company serving poultry, livestock and aquaculture farmers across Assam with quality, affordable and scientifically formulated feeds.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <nav class="footer-links" aria-label="Footer navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="products.html">Products</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact Us</a>
+          </nav>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <div class="footer-contact-item">
+            <div class="icon" aria-hidden="true">📞</div>
+            <div>
+              <a href="tel:9435197876">+91 94351 97876</a><br>
+              <a href="tel:9864096575">+91 98640 96575</a>
+            </div>
+          </div>
+          <div class="footer-contact-item">
+            <div class="icon" aria-hidden="true">✉️</div>
+            <div><a href="mailto:easternfeeds@gmail.com">easternfeeds@gmail.com</a></div>
+          </div>
+          <div class="footer-contact-item">
+            <div class="icon" aria-hidden="true">📍</div>
+            <div>Near Central Training Institute, Panikhaiti, Guwahati – 781026, Assam</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        &copy; 2026 Eastern Feeds. All Rights Reserved. | Panikhaiti, Guwahati, Assam
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    /* Gallery category filter */
+    (function () {
+      const btns  = document.querySelectorAll('[data-gcat]');
+      const items = document.querySelectorAll('[data-gcat].gallery-item');
+      btns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          btns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const cat = btn.dataset.gcat;
+          items.forEach(item => {
+            item.style.display = (cat === 'all' || item.dataset.gcat === cat) ? '' : 'none';
+          });
+        });
+      });
+      /* Keyboard accessibility for gallery items */
+      items.forEach(item => {
+        item.addEventListener('keydown', e => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); item.click(); }
+        });
+      });
+    })();
+
+    /* Lightbox — support real images */
+    (function () {
+      const lightbox  = document.getElementById('lightbox');
+      const closeBtn  = lightbox.querySelector('.lightbox-close');
+      const lbContent = lightbox.querySelector('.lightbox-content');
+
+      document.querySelectorAll('.gallery-item').forEach((item, idx) => {
+        item.addEventListener('click', () => {
+          const src   = item.dataset.src;
+          const title = item.dataset.title || `Gallery Image ${idx + 1}`;
+          if (src) {
+            lbContent.innerHTML = `
+              <img src="${src}" alt="${title}"
+                   style="max-width:80vw;max-height:75vh;border-radius:8px;display:block;object-fit:contain;">
+              <p style="font-size:.85rem;opacity:.7;margin-top:12px">${title}</p>`;
+          } else {
+            lbContent.innerHTML = `
+              <div style="font-size:4rem">🖼️</div>
+              <p style="font-size:1rem;opacity:.85">${title}</p>
+              <p style="font-size:.8rem;opacity:.55">Image coming soon</p>`;
+          }
+          lightbox.classList.add('open');
+          document.body.style.overflow = 'hidden';
+        });
+      });
+
+      function closeLightbox() {
+        lightbox.classList.remove('open');
+        document.body.style.overflow = '';
+      }
+      closeBtn.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+      document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+    })();
+  </script>
+</body>
+</html>
