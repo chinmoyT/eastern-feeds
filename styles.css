@@ -673,7 +673,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   flex: 0 0 calc((100% - 60px) / 4);
   min-width: 0;
   background: var(--white);
-  border: none;
+  border: 1px solid rgba(0,0,0,.07);
   border-radius: 18px;
   box-shadow: 0 4px 20px rgba(27,77,27,.1);
   overflow: hidden;
@@ -704,14 +704,9 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 /* Image area */
 .car-track .product-img {
   height: 240px;
-  background: linear-gradient(160deg, #f0fdf4 0%, #dcfce7 100%);
+  background: #ffffff;
   position: relative;
 }
-.car-track .product-card[data-cat="pig"]     .product-img { background: linear-gradient(160deg, #fce4ec 0%, #f8bbd0 100%); }
-.car-track .product-card[data-cat="fish"]    .product-img { background: linear-gradient(160deg, #e1f5fe 0%, #b3e5fc 100%); }
-.car-track .product-card[data-cat="cattle"]  .product-img { background: linear-gradient(160deg, #efebe9 0%, #d7ccc8 100%); }
-.car-track .product-card[data-cat="desi"]    .product-img { background: linear-gradient(160deg, #fff8e1 0%, #ffe082 100%); }
-.car-track .product-card[data-cat="counter"] .product-img { background: linear-gradient(160deg, #fffde7 0%, #fff176 100%); }
 
 .car-track .product-img img {
   background: transparent;
@@ -733,11 +728,6 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   z-index: 3;
   line-height: 1;
 }
-.car-track .product-card[data-cat="pig"]     .pc-label { background: #7b1fa2; }
-.car-track .product-card[data-cat="fish"]    .pc-label { background: #01579b; }
-.car-track .product-card[data-cat="cattle"]  .pc-label { background: #4e342e; }
-.car-track .product-card[data-cat="desi"]    .pc-label { background: var(--gold-dark); color: #1a1a1a; }
-.car-track .product-card[data-cat="counter"] .pc-label { background: var(--brown-dark); }
 
 /* Bottom label */
 .car-track .product-body {
@@ -746,9 +736,6 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   background: var(--white);
   text-align: center;
 }
-.car-track .product-card[data-cat="pig"]    .product-body { border-top-color: #ce93d8; }
-.car-track .product-card[data-cat="fish"]   .product-body { border-top-color: #4fc3f7; }
-.car-track .product-card[data-cat="cattle"] .product-body { border-top-color: #bcaaa4; }
 
 .car-track .product-body h3 {
   font-size: .95rem;
@@ -1603,4 +1590,81 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 
   /* Add space so page content isn't hidden behind the bottom nav */
   body { padding-bottom: calc(60px + env(safe-area-inset-bottom, 0)); }
+}
+
+/* ── WhatsApp Floating Button ── */
+.wa-float {
+  position: fixed;
+  bottom: 28px;
+  right: 24px;
+  z-index: 9998;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+@media (max-width: 768px) {
+  .wa-float { bottom: 80px; }
+}
+.wa-toggle {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25D366;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 18px rgba(37,211,102,.5);
+  transition: transform .2s, box-shadow .2s;
+  flex-shrink: 0;
+}
+.wa-toggle:hover { transform: scale(1.08); box-shadow: 0 6px 22px rgba(37,211,102,.6); }
+.wa-toggle svg { width: 28px; height: 28px; fill: #fff; }
+.wa-numbers {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  opacity: 0;
+  transform: translateY(8px) scale(.97);
+  pointer-events: none;
+  transition: opacity .2s ease, transform .2s ease;
+}
+.wa-float.open .wa-numbers {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+.wa-num {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px 16px;
+  text-decoration: none;
+  box-shadow: 0 2px 14px rgba(0,0,0,.13);
+  min-width: 175px;
+  border-left: 4px solid #25D366;
+  transition: box-shadow .15s;
+}
+.wa-num:hover { box-shadow: 0 4px 18px rgba(0,0,0,.2); }
+.wa-num-name {
+  font-size: .88rem;
+  color: #1a1a1a;
+  font-weight: 700;
+  margin-bottom: 1px;
+}
+.wa-num-label {
+  font-size: .68rem;
+  color: #25D366;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .06em;
+}
+.wa-num-tel {
+  font-size: .92rem;
+  color: #1a1a1a;
+  font-weight: 600;
+  margin-top: 2px;
 }

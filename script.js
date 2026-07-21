@@ -320,3 +320,21 @@ document.body.appendChild(backToTop);
 
   document.body.appendChild(nav);
 })();
+
+/* ── WhatsApp floating button toggle ── */
+document.addEventListener('DOMContentLoaded', function () {
+  const float  = document.getElementById('waFloat');
+  const toggle = document.getElementById('waToggle');
+  if (!float || !toggle) return;
+  toggle.addEventListener('click', function (e) {
+    e.stopPropagation();
+    const open = float.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
+  });
+  document.addEventListener('click', function (e) {
+    if (!float.contains(e.target)) {
+      float.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+});
