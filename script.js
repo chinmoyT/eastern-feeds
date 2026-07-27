@@ -3,7 +3,7 @@
    ============================================================ */
 
 /* ---------- Preloader ---------- */
-window.addEventListener('load', function () {
+document.addEventListener('DOMContentLoaded', function () {
   var preloader = document.getElementById('preloader');
   if (preloader) preloader.classList.add('hidden');
 });
