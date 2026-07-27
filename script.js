@@ -2,6 +2,12 @@
    EASTERN FEEDS — Main Script
    ============================================================ */
 
+/* ---------- Preloader ---------- */
+window.addEventListener('load', function () {
+  var preloader = document.getElementById('preloader');
+  if (preloader) preloader.classList.add('hidden');
+});
+
 /* ---------- Navbar scroll & hamburger ---------- */
 (function () {
   const navbar    = document.querySelector('.navbar');
@@ -11,7 +17,6 @@
   if (navbar) {
     window.addEventListener('scroll', () => {
       navbar.classList.toggle('scrolled', window.scrollY > 40);
-      backToTop.classList.toggle('show', window.scrollY > 400);
     });
   }
 
@@ -39,13 +44,6 @@
   });
 })();
 
-/* ---------- Back to top ---------- */
-const backToTop = document.createElement('a');
-backToTop.href = '#top';
-backToTop.className = 'back-to-top';
-backToTop.setAttribute('aria-label', 'Back to top');
-backToTop.innerHTML = '&#8679;';
-document.body.appendChild(backToTop);
 
 /* ---------- Fade-up on scroll ---------- */
 (function () {
