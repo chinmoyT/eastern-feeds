@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Sitemap — update domain below once the site goes live
-Sitemap: https://www.easternfeeds.in/sitemap.xml
+Sitemap: https://www.eastern-feeds.com/sitemap.xml
